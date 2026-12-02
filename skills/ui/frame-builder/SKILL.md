@@ -53,6 +53,8 @@ Limits: pagination, sort, filters the API supports
 Gaps: <what the screen seems to need that the API or domain lacks>
 ```
 
+Write the contract into the notes frame on the canvas (step 3), not only in the chat: `frame-to-code` runs in another session and reads it from there.
+
 Design against this contract. A field, state or action the screen needs but the contract lacks is never invented: it becomes a pending note on the canvas and a line in the final report. In existing frames, every element that contradicts the contract gets the same treatment.
 
 **Current screen.** If one exists, capture it with a browser tool (load the project's browser skill) and place the captures in the project's "current" section.
@@ -79,7 +81,7 @@ User and task: <one sentence>
 Target: match the references' quality as closely as possible, aim for 99.9%. Done = judges >= <bar>/10.
 Target image: <name, or none: references are inspiration only>
 From the references: <ref -> what it gives, one line each>
-Data: <fields and actions from the data contract>
+Data contract: <the full report from step 1, as written by the software-architect>
 States: with data, empty, loading, error, many rows / long text, <screen-specific: no permission, read-only, ...>
 Viewports: desktop + phone width
 Banned: see slop.md; plus <project-specific bans>
@@ -132,5 +134,4 @@ If the screen opens dialogs, panels or multi-step actions, lay out the flow with
   - Final score per judge and the score of every round.
   - What stayed below the bar and why.
   - Pending notes for the code session (fields, states or components the contract lacks).
-  - The data contract, so the code flow starts from it.
-  - Frame names to implement, for the code flow.
+  - Frame names to implement. The code flow is `frame-to-code`; it reads the data contract from the notes frame.
