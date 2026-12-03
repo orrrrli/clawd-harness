@@ -483,6 +483,19 @@ EOF
     echo "OK: Created CLAUDE.md"
 }
 
+# design/CLAUDE.md: the project's design rules, read by ui-designer and frame-builder.
+# Every project gets one so no screen is designed without a design file and a
+# Foundation page. An existing one is left untouched.
+project_design_md() {
+    if [ -f "design/CLAUDE.md" ]; then
+        echo "OK: design/CLAUDE.md already exists, skipping"
+        return
+    fi
+    mkdir -p design
+    sed "s/<Project>/$PROJECT_NAME/" "$STACK_DIR/skills/ui/frame-builder/project-template.md" > design/CLAUDE.md
+    echo "OK: Created design/CLAUDE.md (fill its <placeholders> on the first frame-builder run)"
+}
+
 # Commit message hook. It lives only in this stack: the repo gets local,
 # untracked config pointing at it, and no file is copied into the project.
 project_commit_hook() {
@@ -527,6 +540,7 @@ echo "OK: Created .claude/ context subdirectories"
 update_gitignore
 project_settings
 project_claude_md
+project_design_md
 project_commit_hook
 
 echo ""

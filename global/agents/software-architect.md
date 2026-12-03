@@ -21,6 +21,7 @@ Routing table:
 - vague ask, AC missing → business-analyst
 - "where does X live" → Explore (built-in)
 - Story or Task to implement → spec-apply skill (it runs spec-verify and security-auditor)
+- screen with frames marked Ready for dev to implement → frame-to-code skill
 - code written, pre-merge → code-reviewer and security-auditor (same message, concurrent) when auth/untrusted input is involved; code-reviewer alone otherwise
 - failing test, cause unclear → debugger
 

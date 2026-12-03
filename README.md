@@ -465,6 +465,7 @@ into this stack:
 | `.claude/business/`, `architecture/`, `domains/`, `engineering/` | `graphify-out/` |
 | | `.claude/commands/dotnet`, `.claude/recipes` (dotnet init only) |
 | `.claude/settings.json` | `.claude/settings.local.json` |
+| `design/CLAUDE.md` and the design file (`frame-builder` rules; created from `skills/ui/frame-builder/project-template.md`) | |
 
 > [!IMPORTANT]
 > Projects initialized before this change have a bare `.claude/` line in their
