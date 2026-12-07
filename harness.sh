@@ -49,6 +49,7 @@ GLOBAL_SKILLS=(
     productivity/blind-pick
     productivity/grill-me
     productivity/handoff
+    productivity/parallel-worktrees
 )
 
 # Links ~/.claude/<name> -> global/<name>. A real directory is backed up, never deleted.
