@@ -60,7 +60,7 @@ The rest of the document is grouped by topic. Examples use React and TypeScript 
 - **Derived data stored instead of computed**: `fullName` kept in state next to `firstName` and `lastName`. Derive it with selectors.
 - **Filters, tabs and pagination not in the URL**: refresh and share links lose the view. Put shareable state in search params.
 - **Boolean explosion** (`isLoading`, `isError`, `isSuccess`, `isEmpty` combinations that can't all be true): impossible states. Use a discriminated union or a state machine.
-- **Over-broad selectors** (`useStore(state => state)`): every update re-renders the component. Select only what you need.
+- **Over-broad selectors** (`useStore(state => state)`, or in Zustand destructuring the whole store: `const { a } = useStore()`): every update re-renders the component. Select only the slice you need: `useStore(s => s.a)`.
 - **Persisting sensitive or huge state** to `localStorage` without versioning or expiry: stale shapes break the app after a deploy.
 - **Optimistic updates without rollback**: the UI lies when the request fails.
 

@@ -15,6 +15,6 @@ Shapes you would otherwise write. Budget: 10 lines; a new one displaces the weak
 - Never put the HTTP status in an error message and branch on `message.includes('401')`. Throw an error that carries `status`.
 - (React) Never mirror a prop into state with `useEffect(() => setX(prop), [prop])`, and never disable `exhaustive-deps` or `set-state-in-effect`. Derive it in render or reset with `key`.
 - Never hand-roll a modal (`fixed inset-0` div + backdrop `onClick`). Use the project's Dialog primitive or `<dialog>`, and give icon-only buttons an `aria-label`.
-- (Zustand) Never destructure the whole store (`const { a } = useStore()`). Select a slice: `useStore(s => s.a)`.
+- Never put an icon or emoji inside a colored rounded square (an app-icon tile). Use a small accent dot or the label alone.
 - Never compute money with floats and `toFixed`. Use integer cents.
 - Never show the error of a write made inside an open modal only in a toast. The modal aria-hides the page and its overlay can cover the toast; keep the error inside the modal.
