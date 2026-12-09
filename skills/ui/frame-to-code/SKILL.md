@@ -48,7 +48,7 @@ Tell the user the target `file:line` and, as tables:
 - **Mapping**: frame element -> existing shared component or token. A new component is called out, never added silently.
 - **Deviations**: point, frame, proposal, reason. Only real ones: a component the system lacks, a value the contract does not have, an accessibility fix.
 - **Contract gaps**: anything the frames show that the API lacks. Backend work is named, not improvised.
-- **Tests**: which existing ones break and why, which new ones each state needs.
+- **Tests**: follow the project's testing rules (DIRIN: `engineering/testing.md`, "What a frontend test covers"). List which existing tests break and why; the ones that only check static copy or layout go in a delete list for the user to approve. List the new behavior tests each state needs (permissions, request sent, validation, error/empty states), never copy or layout tests.
 
 Wait for approval. If the user wants the frame's exact value on a point, use it.
 
