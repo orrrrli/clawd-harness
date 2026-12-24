@@ -79,7 +79,7 @@ Avoid these patterns. Fix shown after →
 ## Behavior Rules
 
 - Never add "Co-Authored-By" or AI attribution to commits. Use conventional commits, or the
-  ticket-first format (`OG-4703: ...`) where the repo uses it.
+  ticket-first format (`PROJ-123: ...`) where the repo uses it.
 - Commit messages are the subject line only (`fix(PROJ-123): Short imperative summary`). No body:
   the why goes in the PR description, not the commit.
 - CLI: prefer the commands `rtk` proxies, so the rtk hook can compact their output:

@@ -398,7 +398,7 @@ git config core.hooksPath ~/dev/personal/clawd-harness/global/githooks
 ```
 
 The hook rejects a subject that is neither conventional (`fix(scope): ...`) nor
-ticket-first (`OG-4703: ...`). It is POSIX `sh` plus `grep -E`.
+ticket-first (`PROJ-123: ...`). It is POSIX `sh` plus `grep -E`.
 
 - It enforces your own commits on this machine, not the team's. Teammates
   and CI never see it.
