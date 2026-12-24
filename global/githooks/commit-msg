@@ -1,6 +1,6 @@
 #!/bin/sh
 # commit-msg: the subject must be a conventional commit (`fix(scope): ...`) or
-# ticket-first (`OG-4703: ...`). POSIX sh + grep -E only, so it runs anywhere git
+# ticket-first (`PROJ-123: ...`). POSIX sh + grep -E only, so it runs anywhere git
 # does, Git for Windows included.
 #
 # Lives only in clawd-harness; nothing is copied into work repos. Each
@@ -31,7 +31,7 @@ ERROR: Commit message follows neither accepted format.
 
 Conventional: <type>(<scope>): <description>
 Types:        feat | fix | chore | docs | style | refactor | perf | test | build | ci | revert
-Ticket:       <TEAM>-<number>: <description>   e.g. OG-4703: Play Golf - GHIN
+Ticket:       <TEAM>-<number>: <description>   e.g. PROJ-123: Add login form
 
 Got: "$subject"
 EOF

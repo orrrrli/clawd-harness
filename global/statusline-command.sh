@@ -103,8 +103,8 @@ if [ -n "$top" ]; then
     fi
   fi
 fi
-# Hub (e.g. ~/dallio/ga): not a repo, branches live in its sub-repos. Only the
-# ones on a ticket branch are shown, shortened to the id (TGN-520). /branches
+# Hub (e.g. ~/work/client): not a repo, branches live in its sub-repos. Only the
+# ones on a ticket branch are shown, shortened to the id (PROJ-123). /branches
 # gives the full detail.
 ticket_of() {
   [[ $1 =~ (^|/)([A-Za-z]+-[0-9]+) ]] && printf '%s' "${BASH_REMATCH[2]}" | tr '[:lower:]' '[:upper:]'
