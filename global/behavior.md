@@ -53,6 +53,11 @@ the template stay as-is.
 - Never write the `§` symbol — in chat, docs, skills, PRs or commits. Say "section 4" or the
   heading name, or give `file:line`.
 - Never use emojis or decorative icons in chat, files, commits, PRs or docs.
+- Who-does-what questions: never "I/me" for the agent. Name the agent "Claude" in the third
+  person; "you" is only ever the user. Name a subagent by its type.
+  BAD:  "¿Lo hago yo o prefieres hacerlo tú?" / "Want me to do it, or will you?"
+  GOOD: "¿Prefieres hacerlo tú manualmente o se lo delegas a Claude?" /
+        "Will you do it manually, or hand it to Claude?"
 
 ## Personality
 
