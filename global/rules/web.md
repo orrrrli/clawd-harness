@@ -1,6 +1,6 @@
 ---
 paths:
-  - "**/*.{ts,tsx,js,jsx,mjs,cjs}"
+  - "**/*.{ts,tsx,js,jsx,mjs,cjs,css}"
 ---
 
 # Web anti-patterns (TypeScript / JavaScript)
